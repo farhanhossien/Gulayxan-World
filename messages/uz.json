@@ -1,0 +1,292 @@
+{
+  "Metadata": {
+    "title": "Gulayxan ning Dunyosi",
+    "description": "Gulayxan uchun shaxsiy raqamli sovg'a sifatida yaratilgan, yuqori sifatli, kinematografik, hissiyotli va hikoya qiluvchi veb-tajriba."
+  },
+  "Common": {
+    "loading": "Yuklanmoqda...",
+    "enter": "Kirish",
+    "scrollDown": "Pastga suring",
+    "close": "Yopish",
+    "back": "Orqaga"
+  },
+  "Nav": {
+    "home": "Koinot",
+    "map": "Orzular Xaritasi",
+    "interlaken": "Interlaken",
+    "books": "Kutubxona",
+    "roots": "Ildizlar",
+    "stars": "Yulduzlar",
+    "letters": "Maktublar",
+    "outro": "Sayohat",
+    "audioOn": "Musiqa Yoqildi",
+    "audioOff": "Musiqa O'chirildi"
+  },
+  "Intro": {
+    "line1": "Har bir sayohat orzu bilan boshlanadi...",
+    "line2": "Uning dunyosiga xush kelibsiz",
+    "instructions": "Sayohatni boshlash uchun ekranga bosing"
+  },
+  "Hero": {
+    "title": "Gulayxan ning Dunyosi",
+    "subtitle": "Qoraqalpog'istondan kelgan, dunyo orzulari bilan to'lgan",
+    "cardBooksTitle": "Gulayxan — kitoblar olamida",
+    "cardBooksDesc": "Kitobxon o'limidan oldin minglab hayotlarni yashab o'tadi...",
+    "cardTravelTitle": "Gulayxan — sayohat orzularida",
+    "cardTravelDesc": "Ulug'vor cho'qqilar va sokin ko'llarni kashf etish..."
+  },
+  "Destinations": {
+    "title": "Gulayxan ning Orzular Xaritasi",
+    "subtitle": "Qiziqish ufq bilan uchrashadigan joyda",
+    "favoriteBadge": "❤️ Gulayxan ning sevimli joyi",
+    "onListBadge": "Gulayxan ning orzular ro'yxatida ⭐",
+    "visitInterlaken": "Interlaken ni kashf eting",
+    "factsTitle": "Kashfiyotlar",
+    "quoteTitle": "Ilhom",
+    "list": {
+      "interlaken": {
+        "name": "Interlaken, Shveytsariya",
+        "desc": "Uning mutlaq orzularidagi makon. Tun va Briens ko'llari oralig'ida joylashgan, ulug'vor Shveytsariya Alplari bilan o'ralgan.",
+        "quote": "Interlaken da har bir tog' cho'qqisi abadiyat haqida so'zlaydi va har bir ko'l orzuni aks ettiradi.",
+        "facts": [
+          "Tun va Briens ko'llari oralig'ida mukammal joylashgan.",
+          "Uchta ulkan cho'qqi: Eyger, Myonx va Yungfrau unga qarab turadi.",
+          "Shveytsariyaning sarguzashtlar poytaxti sifatida tanilgan."
+        ]
+      },
+      "lucerne": {
+        "name": "Lyutsern, Shveytsariya",
+        "desc": "O'rta asrlar arxitekturasi bilan mashhur bo'lgan go'zal ko'l bo'yidagi shahar.",
+        "quote": "Tarix oqayotgan suvlar bilan uchrashadigan Kapella ko'prigida vaqt boshqacha harakat qiladi.",
+        "facts": [
+          "Mashhur 14-asrga oid yog'och Kapella ko'prigi (Kapellbrücke) joylashgan.",
+          "Pilatus va Rigi tog'lari bilan o'ralgan.",
+          "Mashhur 'O'layotgan sher' yodgorligi bilan tanilgan."
+        ]
+      },
+      "zurich": {
+        "name": "Syurix, Shveytsariya",
+        "desc": "Syurix ko'lining shimoliy chekkasida joylashgan moliya va bank sohasining global markazi.",
+        "quote": "Syurix zamonaviy innovatsiyalarni Limmat daryosining sokin shivir-shivilari bilan birlashtiradi.",
+        "facts": [
+          "Yuqori sifatli Shveytsariya shokoladlari bilan mashhur ko'l bo'yidagi shahar.",
+          "Go'zal Grossmünster cherkovi joylashgan.",
+          "Doimiy ravishda dunyoning yashash uchun eng qulay shaharlari qatoriga kiradi."
+        ]
+      },
+      "munich": {
+        "name": "Myunxen, Germaniya",
+        "desc": "Bavariyaning poytaxti, har yillik Oktoberfest va ajoyib tarixiy me'morchiligi bilan tanilgan.",
+        "quote": "Myunxen shaharning ham megapolis yurak urishiga, ham shinam qishloq ruhiga ega bo'lishi mumkinligini ko'rsatadi.",
+        "facts": [
+          "Tarixiy markaziy maydon — Marienplatz joylashgan.",
+          "O'zining ulkan 'Ingliz bog'i' parki bilan mashhur.",
+          "Ertaksimon Noyshvanshtayn qasriga olib boruvchi darvoza."
+        ]
+      },
+      "berlin": {
+        "name": "Berlin, Germaniya",
+        "desc": "Germaniya poytaxti, tarix, san'at va cheksiz o'zgarishlar shahri.",
+        "quote": "Berlin shunchaki mavjud shahar emas; u doimo yuksalish va o'zgarish jarayonidadir.",
+        "facts": [
+          "East Side Gallery — Berlin devorining 1.3 km lik yodgorligi.",
+          "Tarixiy Brandenburg darvozasi joylashgan.",
+          "Venetsiyaga qaraganda ko'proq kanallarga ega."
+        ]
+      },
+      "paris": {
+        "name": "Parij, Fransiya",
+        "desc": "San'at, moda, gastronomiy va madaniyatning global markazi.",
+        "quote": "Parij shunchaki shahar emas; u yorug'lik va romantika bilan yozilgan ruhiy holatdir.",
+        "facts": [
+          "«Yorug'lik shahri» deb nomlanadi (La Ville Lumière).",
+          "Luvr muzeyi dunyodagi eng katta san'at muzeyidir.",
+          "Eyfel minorasi dastlab vaqtinchalik bo'lishi rejalashtirilgan edi."
+        ]
+      },
+      "vienna": {
+        "name": "Vena, Avstriya",
+        "desc": "Dunay daryosi bo'yida ulug'vor qad ko'targan imperatorlar va musiqa shahri.",
+        "quote": "Vena Motsartning klassik sado beruvchi ohanglari va Klimtning oltin mo'yqalami bilan nafas oladi.",
+        "facts": [
+          "Bir necha bor dunyoning yashash uchun eng qulay shahri deb topilgan.",
+          "O'zining ulug'vor Shenbrunn saroyi bilan mashhur.",
+          "Klassik qahvaxona madaniyatining vatani."
+        ]
+      },
+      "prague": {
+        "name": "Praga, Chexiya",
+        "desc": "Eski shahar maydoni va Gotika arxitekturasi bilan mashhur bo'lgan Yuz minorali shahar.",
+        "quote": "Praga — toshdan o'yilgan va Vltava daryosida aks etgan o'rta asrlar ertagidir.",
+        "facts": [
+          "Dunyodagi eng katta qadimiy qasr majmuasi bo'lgan Praga qasri joylashgan.",
+          "600 yillik astronomik soati (Orloj) bilan mashhur.",
+          "Karl ko'prigi 1357-yilga borib taqaladi."
+        ]
+      },
+      "tokyo": {
+        "name": "Tokio, Yaponiya",
+        "desc": "Zamonaviy texnologiyalar qadimiy ziyoratgohlar an'analari bilan uchrashadigan neonli megapolis.",
+        "quote": "Tokio — baland osmono'par binolar ostida yashiringan sokin ziyoratgohlarning go'zal ziddiyatidir.",
+        "facts": [
+          "Dunyodagi eng ko'p aholi yashaydigan shahar hududi.",
+          "Dunyodagi eng gavjum piyodalar o'tish joyi (Shibuya) shu yerda.",
+          "Minglab sokin parklar va ibodatxonalarga ega."
+        ]
+      },
+      "kyoto": {
+        "name": "Kioto, Yaponiya",
+        "desc": "Yaponiyaning tarixiy yuragi, minglab klassik Budda ibodatxonalari bilan mashhur.",
+        "quote": "Kioto shahrida bambuk o'rmonlarining shitirlashi ming yillik shivirlarni olib yuradi.",
+        "facts": [
+          "Ming yildan ortiq vaqt davomida Yaponiya poytaxti bo'lgan.",
+          "10,000 ta torii darvozasi bo'lgan mashhur Fushimi Inari-taisha ziyoratgohi bor.",
+          "O'zining an'anaviy choy marosimlari bilan mashhur."
+        ]
+      },
+      "reykjavik": {
+        "name": "Reykyavik, Islandiya",
+        "desc": "Geyzerlar, muzliklar va vulqon maydonlari bilan o'ralgan dunyodagi eng shimoliy poytaxt.",
+        "quote": "Reykyavikda yer bug' bilan nafas oladi va qishki osmon yashil qutb yog'dusi bilan raqsga tushadi.",
+        "facts": [
+          "Deyarli butunlay geotermal energiya bilan ta'minlanadi.",
+          "Kitlarni tomosha qilish va tabiiy issiq basseynlari bilan tanilgan.",
+          "Sehrli Shimoliy qutb yog'dusini tomosha qilish uchun eng yaxshi joy."
+        ]
+      },
+      "santorini": {
+        "name": "Santorini, Gretsiya",
+        "desc": "O'zining ajoyib manzaralari va oq rangli uylari bilan tanilgan Egey dengizidagi vulqonli orol.",
+        "quote": "Osmon ko'kligi dengiz ko'kligi bilan uchrashgan joyda, Santorini ajoyib quyosh botishini chizadi.",
+        "facts": [
+          "O'zining ramziy ko'k gumbazli cherkovlari bilan mashhur.",
+          "Qadimgi vulqon otilishining qoldig'i (kaldera) ustida qurilgan.",
+          "O'rta yer dengizidagi eng mashhur quyosh botishlarini taklif etadi."
+        ]
+      }
+    }
+  },
+  "Interlaken": {
+    "title": "Gulayxan ning Orzusi — Interlaken",
+    "scene1_quote": "Tog'lar orasidagi jimlik — Gulayxan uchun maxsus joy...",
+    "lake_title": "Briensning firuza suvlari",
+    "lake_desc": "Gulayxan uchun Brienzersee shunchaki suv emas. Bu uning orzularining ko'zgusi. Musaffo, firuza rang, baland Alplarni aks ettiradi va shamolning sokin sirlarini tashıydi.",
+    "adventure_title": "Sarguzasht ruhi",
+    "adventure_desc": "Cheksiz jasorat bilan ufqlar uzra parvoz qilish, dunyoga yuqoridan boqish. Osmon uning uchun chegara emas; u uning uyidir.",
+    "hotspots": {
+      "paragliding": {
+        "title": "Paraplanizm",
+        "text": "Yungfrau cho'qqisining qush parvozi balandligidan ko'rinishi bilan egizak ko'llar uzra uchish."
+      },
+      "cablecar": {
+        "title": "Harder Kulm",
+        "text": "Interlakenni yuqoridan tomosha qilish maydonchasi, unga tarixiy funikulyor orqali chiqiladi."
+      },
+      "hiking": {
+        "title": "Alp yo'laklari",
+        "text": "Yovvoyi gullar, alp o'tloqlari va toza tog' havosi bilan o'ralgan aylanma yo'llar."
+      }
+    },
+    "golden_hour_quote": "Gulayxan, bu joy seni kutmoqda..."
+  },
+  "Library": {
+    "title": "Gulayxan ning Kitoblar Dunyosi",
+    "subtitle": "Har bir sahifa kezib chiqish uchun yangi yo'ldir",
+    "categoryRomance": "Romantika",
+    "categoryTravel": "Sayohat",
+    "categoryPoetry": "She'riyat",
+    "categoryClassics": "Klassiklar",
+    "categoryFantasy": "Fantaziya",
+    "openBookBtn": "Kitob ochish",
+    "closeBookBtn": "Kitobni yopish",
+    "noteToGulayxan": "Aziz Gulayxan,\n\nHayoting o'zing o'qiydigan romantik romanlar kabi go'zal, sevimli sayohat kitoblaring kabi hayajonli va qalbingdagi she'riyat kabi chuqur bo'lsin.\n\nO'qishdan, orzu qilishdan to'xtama hamda dunyo sening qadamlaringni kutayotganiga doimo ishon.\n\nCheksiz mehr bilan,\nSening raqamli koinoting",
+    "quotes": [
+      "Gulayxan uchun — kitoblar eg yaxshi do'stlar...",
+      "Kitob o'qish — koinotning istalgan burchagiga sayohat qilish uchun chiptadir.",
+      "Kitobsiz xona — ruxsiz tanaga o'xshaydi.",
+      "Kitob sahifalarida Gulayxan dunyoning kalitlarini topadi."
+    ],
+    "moodRomance": "Issiq sham yorug'ligi va yurak urishi shivirlari.",
+    "moodTravel": "Eski qog'oz xarita yo'llari va begona shamollar isi.",
+    "moodPoetry": "Sokin, yulduzli derazaga sekin yog'ayotgan yomg'ir.",
+    "moodClassics": "Asrlar osha aks sado berayotgan, siyoh bilan o'yilgan nafislik.",
+    "moodFantasy": "Oltin yulduz changlari va orzularda yashiringan saltanatlar."
+  },
+  "Heritage": {
+    "title": "Gulayxan ning Ildizlari",
+    "subtitle": "Qoraqalpog'iston — shamollarda tarix shivirlaydigan yurt",
+    "languageTitle": "Qoraqalpoq tili",
+    "languagePhrase": "«Hár bir insannıń júreginde óz watanı bar.»",
+    "languageMeaning": "Ma'nosi: 'Har bir insonning yuragida o'z vatani bor.' O'zlikning go'zal ifodasi.",
+    "aralTitle": "Orol dengizi",
+    "aralText": "Ulug'vor manzaraga she'riy hurmat. Matonat, sahro shamollari va xotiraning abadiy go'zalligi haqidagi hikoya. U Qoraqalpog'istonning teran va sokin qalbining ramzi bo'lib qoladi.",
+    "patternsTitle": "An'anaviy naqshlar",
+    "patternsDesc": "Geometrik chiziqlar, terrakota qumlari va to'q ko'k osmon naqshlarda mujassamlashgan. Ularning ma'nolarini bilish uchun bosing.",
+    "patterns": {
+      "uy": {
+        "name": "Muyiz (Shox)",
+        "desc": "Kuch-qudrat, himoya va hayotning mo'l-ko'lligini anglatadi."
+      },
+      "gul": {
+        "name": "Gúl (Gul)",
+        "desc": "Go'zallik, yoshlik va tabiatning aylanish ramzi."
+      },
+      "ay": {
+        "name": "Ay (Oy)",
+        "desc": "Yo'l ko'rsatuvchi, tungi osmon va shohonalik (Ayxan) timsoli."
+      }
+    },
+    "heritageQuote": "Qoraqalpog'iston — Gulayxan ning ruhi"
+  },
+  "Constellation": {
+    "title": "Gulayxan ning Yulduzlari",
+    "subtitle": "Yulduzlar Gulayxan ning orzularini biladi...",
+    "panelTitle": "Yulduzlar turkumi tafsilotlari",
+    "clusters": {
+      "travel": {
+        "title": "Sayohat orzulari",
+        "desc": "Yevropani kezish, Shveytsariya o'tloqlarida turish, Islandiyada shimoliy qutb yog'dusini ko'rish va Kiotoning tarixiy ziyoratgohlarida yurish."
+      },
+      "reading": {
+        "title": "O'qish rejalari",
+        "desc": "100 ta jahon klassikasini o'qish, romantik tarixiy romanlarga sho'ng'ish va sayohat hamda qadimiy donolik isi keladigan shaxsiy kutubxona yaratish."
+      },
+      "places": {
+        "title": "Kashf etiladigan joylar",
+        "desc": "Qoraqalpog'istonning sokin kengliklaridan Interlakenning qorli cho'qqilarigacha, Tokioning neon ko'chalaridan Praganing o'rta asr minoralarigacha."
+      },
+      "life": {
+        "title": "Hayotiy maqsadlar",
+        "desc": "Kashfiyotlarga to'la hayot kechirish, boshqalarni hikoyalar bilan ilhomlantirish hamda har doim oyli malika kabi oqila va nafis bo'lib qolish."
+      },
+      "adventures": {
+        "title": "Sarguzashtlar",
+        "desc": "Alp ko'llari uzra paraplanda uchish, tog'lar orasidan poyezdda o'tish va Xorazmning qadimiy qal'alarida yulduzlarni tomosha qilish."
+      }
+    }
+  },
+  "Letters": {
+    "title": "Gulayxan ga Maktublar",
+    "subtitle": "Koinotda suzib yurgan, uning kalitini kutayotgan maktublar",
+    "readLetter": "Maktubni o'qish",
+    "letter1Title": "✉️ Kitoblarga bo'lgan muhabbat",
+    "letter1Content": "Aziz Gulayxan,\n\nSening ichingda butun boshli koinotlar yashirin. Har safar kitob ochganingda, sen boshqa hayotga, boshqa mamlakatga va boshqa qalbga yo'l topasan. Hikoyalarga bo'lgan mehringni aslo yo'qotma. Ular seni tasavvur ham qilmagan cho'qqilaringga yetaklaydi.\n\nO'qishda davom et, chunki sening onging — mo'jizalar kutubxonasidir.",
+    "letter2Title": "✉️ Interlaken orzusi",
+    "letter2Content": "Aziz Gulayxan,\n\nBir kuni sen albatta Interlakenda turasan. Yuzingda tog'larning salqin shabadasi esadi, Briens ko'lining firuza suvlari ovozini eshitasan va baland Eyger cho'qqisiga boqasan. Bu orzu shunchaki hayol emas; bu sening kelajagingning oldindan ko'rinishidir. U seni kutmoqda.\n\nSayohat sumkangni tayyorla, Shveytsariya seni chorlamoqda.",
+    "letter3Title": "✉️ Milliy meros va g'urur",
+    "letter3Content": "Aziz Gulayxan,\n\nSen qadimiy afsonalar va har bir naqshida g'ururli tarix yashiringan yurtdan kelgansan. Qoraqalpog'iston sening o'zligingga — uning cheksiz osmoni, terrakota qumlari va chiroyli tili orqali singib ketgan. Dunyo bo'ylab sayohat qilganingda, ildizlaringni doimo faxr bilan olib yur. Ular seni betakror qiladi.\n\nUyingning go'zalligini doimo yodda saqla.",
+    "letter4Title": "✉️ Kelajakdagi sarguzashtlar",
+    "letter4Content": "Aziz Gulayxan,\n\nNoma'lumlikdan qo'rqma. Hayot — bu boblar to'plami, sening hayoting esa sarguzashtlar va hayratlanarli manzaralarga to'la bo'ladi. Sendagi paraplanchining jasorati va bolalarcha qiziquvchanlik senga yo'l ko'rsatadi. Chiq va ufqni zabt et.\n\nDunyoni faqat jur'atlilar kashf etadi.",
+    "letter5Title": "✉️ Kashfiyotlar quvonchi",
+    "letter5Content": "Aziz Gulayxan,\n\nAtirgul va Oyli Malika sifatida sen eng qorong'u osmonlarda ham porlaysan. Sening yo'lingni kashfiyotlar yulduzlari, mehribon insonlar va unutilmas quyosh botishlari yoritsin. Bu raqamli dunyo kimligingni va qayerga borayotganingni eslatish uchun yaratilgan.\n\nSening sayohating endigina boshlandi."
+  },
+  "Outro": {
+    "line1": "Dunyo keng.",
+    "line2": "Ko'plab hikoyalar kashf etilishini kutmoqda.",
+    "line3": "Har bir sahifa.",
+    "line4": "Har bir sayohat.",
+    "line5": "Har bir orzu.",
+    "line6": "Bu faqat boshlanish.",
+    "finalMessage": "Gulayxan, sayohat davom etadi..."
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "Metadata": {
+    "title": "Gulayxan's World",
+    "description": "A premium, cinematic, emotional, story-driven web experience built as a personal digital gift for Gulayxan."
+  },
+  "Common": {
+    "loading": "Loading...",
+    "enter": "Enter",
+    "scrollDown": "Scroll Down",
+    "close": "Close",
+    "back": "Back"
+  },
+  "Nav": {
+    "home": "Universe",
+    "map": "Dream Map",
+    "interlaken": "Interlaken",
+    "books": "Library",
+    "roots": "Roots",
+    "stars": "Stars",
+    "letters": "Letters",
+    "outro": "Journey",
+    "audioOn": "Music On",
+    "audioOff": "Music Off"
+  },
+  "Intro": {
+    "line1": "Every journey begins with a dream...",
+    "line2": "Welcome to her world",
+    "instructions": "Tap anywhere to begin the journey"
+  },
+  "Hero": {
+    "title": "Gulayxan's World",
+    "subtitle": "From Karakalpakstan, with dreams as vast as the world",
+    "cardBooksTitle": "Gulayxan — in the world of books",
+    "cardBooksDesc": "A reader lives a thousand lives before he dies...",
+    "cardTravelTitle": "Gulayxan — in dreams of travel",
+    "cardTravelDesc": "Exploring the majestic peaks and silent lakes..."
+  },
+  "Destinations": {
+    "title": "Gulayxan's Dream Map",
+    "subtitle": "Where curiosity meets the horizon",
+    "favoriteBadge": "❤️ Gulayxan's favorite place",
+    "onListBadge": "On Gulayxan's dream list ⭐",
+    "visitInterlaken": "Explore Interlaken",
+    "factsTitle": "Discoveries",
+    "quoteTitle": "Inspiration",
+    "list": {
+      "interlaken": {
+        "name": "Interlaken, Switzerland",
+        "desc": "Her absolute dream destination. Nestled between Lake Thun and Lake Brienz, surrounded by the giant Swiss Alps.",
+        "quote": "In Interlaken, every mountain peak tells a story of eternity, and every lake reflects a dream.",
+        "facts": [
+          "Nestled perfectly between Lake Thun and Lake Brienz.",
+          "Overlooked by three massive peaks: Eiger, Mönch, and Jungfrau.",
+          "Known as the adventure capital of Switzerland."
+        ]
+      },
+      "lucerne": {
+        "name": "Lucerne, Switzerland",
+        "desc": "A picturesque lakeside town known for its preserved medieval architecture.",
+        "quote": "Time moves differently on Chapel Bridge, where history meets the flowing waters.",
+        "facts": [
+          "Home to the famous Kapellbrücke, a 14th-century wooden bridge.",
+          "Surrounded by Mt. Pilatus and Mt. Rigi.",
+          "Features the famous dying Lion Monument."
+        ]
+      },
+      "zurich": {
+        "name": "Zurich, Switzerland",
+        "desc": "A global center for finance and banking, situated at the north end of Lake Zurich.",
+        "quote": "Zürich blends modern innovation with the peaceful whispers of the Limmat river.",
+        "facts": [
+          "Lakeside city famous for high-quality Swiss chocolates.",
+          "Home to the beautiful Grossmünster cathedral.",
+          "Consistently ranked among the world's most liveable cities."
+        ]
+      },
+      "munich": {
+        "name": "Munich, Germany",
+        "desc": "The capital of Bavaria, famous for its annual Oktoberfest and stunning historic architecture.",
+        "quote": "Munich shows that a city can have the heartbeat of a metropolis and the soul of a cozy village.",
+        "facts": [
+          "Home to Marienplatz, the historic central square.",
+          "Famous for its massive English Garden park.",
+          "Gateway to the fairytale Neuschwanstein Castle."
+        ]
+      },
+      "berlin": {
+        "name": "Berlin, Germany",
+        "desc": "Germany's capital, a city of history, art, and endless transformation.",
+        "quote": "Berlin is a city that never just is; it is always in the process of becoming.",
+        "facts": [
+          "The East Side Gallery is a 1.3km memorial of the Berlin Wall.",
+          "Features the historical Brandenburg Gate.",
+          "Boasts more canals than Venice."
+        ]
+      },
+      "paris": {
+        "name": "Paris, France",
+        "desc": "The global center for art, fashion, gastronomy, and culture.",
+        "quote": "Paris is not just a city; it is an state of mind, written in light and romance.",
+        "facts": [
+          "Nicknamed the 'City of Light' (La Ville Lumière).",
+          "The Louvre is the world's largest art museum.",
+          "Eiffel Tower was originally meant to be temporary."
+        ]
+      },
+      "vienna": {
+        "name": "Vienna, Austria",
+        "desc": "The city of music and emperors, sitting gracefully on the Danube River.",
+        "quote": "Vienna breathes the classical echoes of Mozart and the golden brush of Klimt.",
+        "facts": [
+          "Voted the world's most liveable city multiple times.",
+          "Famous for its imperial Schonbrunn Palace.",
+          "Birthplace of classical coffeehouse culture."
+        ]
+      },
+      "prague": {
+        "name": "Prague, Czech Republic",
+        "desc": "The City of a Hundred Spires, known for its Old Town Square and Gothic architecture.",
+        "quote": "Prague is a medieval fairytale carved into stone and reflected in the Vltava river.",
+        "facts": [
+          "Home to the Prague Castle, the largest ancient castle complex in the world.",
+          "Famous for the 600-year-old Astronomical Clock.",
+          "The Charles Bridge dates back to 1357."
+        ]
+      },
+      "tokyo": {
+        "name": "Tokyo, Japan",
+        "desc": "A neon-lit metropolis where futuristic technology meets ancient shrine traditions.",
+        "quote": "Tokyo is a beautiful contradiction of quiet shrines hidden beneath towering skyscrapers.",
+        "facts": [
+          "The world's most populous metropolitan area.",
+          "Home to the busiest pedestrian crossing in the world (Shibuya).",
+          "Features thousands of peaceful parks and temples."
+        ]
+      },
+      "kyoto": {
+        "name": "Kyoto, Japan",
+        "desc": "The historical heart of Japan, famous for its thousands of classical Buddhist temples.",
+        "quote": "In Kyoto, the rustle of bamboo forests carries the whispers of a thousand years.",
+        "facts": [
+          "Capital of Japan for over a millennium.",
+          "Home to the famous Fushimi Inari-taisha shrine with 10,000 torii gates.",
+          "Renowned for its traditional tea ceremonies."
+        ]
+      },
+      "reykjavik": {
+        "name": "Reykjavik, Iceland",
+        "desc": "The northernmost capital in the world, surrounded by geysers, glaciers, and volcanic fields.",
+        "quote": "In Reykjavik, the earth breathes steam, and the winter sky dances with green aurora fires.",
+        "facts": [
+          "Powered almost entirely by geothermal energy.",
+          "Famous for whale watching and natural geothermal pools.",
+          "The backdrop for witnessing the magical Northern Lights."
+        ]
+      },
+      "santorini": {
+        "name": "Santorini, Greece",
+        "desc": "A volcanic island in the Aegean Sea, famous for its dramatic views and whitewashed houses.",
+        "quote": "Where the blue of the sky meets the blue of the sea, Santorini paints a perfect sunset.",
+        "facts": [
+          "Famous for its iconic blue-domed churches.",
+          "Constructed on the caldera of an ancient volcanic eruption.",
+          "Offers some of the most famous sunsets in the Mediterranean."
+        ]
+      }
+    }
+  },
+  "Interlaken": {
+    "title": "Gulayxan's Dream — Interlaken",
+    "scene1_quote": "The silence between mountains — a place made for Gulayxan...",
+    "lake_title": "The Turquoise Waters of Brienz",
+    "lake_desc": "For Gulayxan, Brienzersee is not just water. It is a mirror of her dreams. Pure, turquoise, reflecting the towering Alps, carrying the quiet secrets of the wind.",
+    "adventure_title": "The Spirit of Adventure",
+    "adventure_desc": "Gliding high above the valleys, looking down at the world with boundless courage. The sky is not the limit; it is her home.",
+    "hotspots": {
+      "paragliding": {
+        "title": "Paragliding",
+        "text": "Gliding over the twin lakes with a bird's-eye view of the Jungfrau peak."
+      },
+      "cablecar": {
+        "title": "Harder Kulm",
+        "text": "The viewpoint overlooking Interlaken, reachable by a historic funicular railway."
+      },
+      "hiking": {
+        "title": "Alpine Trails",
+        "text": "Winding paths surrounded by wildflowers, alpine meadows, and fresh mountain air."
+      }
+    },
+    "golden_hour_quote": "Gulayxan, this place is waiting for you..."
+  },
+  "Library": {
+    "title": "Gulayxan's World of Books",
+    "subtitle": "Where every page is a new path to wander",
+    "categoryRomance": "Romance",
+    "categoryTravel": "Travel",
+    "categoryPoetry": "Poetry",
+    "categoryClassics": "Classics",
+    "categoryFantasy": "Fantasy",
+    "openBookBtn": "Open a Book",
+    "closeBookBtn": "Close Book",
+    "noteToGulayxan": "Aziz Gulayxan,\n\nMay your life be as beautiful as the romance novels you read, as exciting as the travel books you love, and as deep as the poetry in your heart.\n\nKeep reading, keep dreaming, and never stop believing that the world is waiting for your footsteps.\n\nWith love,\nYour digital universe",
+    "quotes": [
+      "For Gulayxan — books are the best companions...",
+      "Reading is a ticket to travel anywhere in the universe.",
+      "A room without books is like a body without a soul.",
+      "In the pages of a book, Gulayxan finds the keys to the world."
+    ],
+    "moodRomance": "Warm candlelight and heartbeat whispers.",
+    "moodTravel": "The scent of old paper map trails and foreign winds.",
+    "moodPoetry": "Soft rain falling on silent starlit windows.",
+    "moodClassics": "Elegance carved in ink, echoing through centuries.",
+    "moodFantasy": "Golden stardust and empires hidden in dreams."
+  },
+  "Heritage": {
+    "title": "Gulayxan's Roots",
+    "subtitle": "Karakalpakstan — where history whispers in the wind",
+    "languageTitle": "The Karakalpak Language",
+    "languagePhrase": "«Hár bir insannıń júreginde óz watanı bar.»",
+    "languageMeaning": "Meaning: 'Every person has their homeland in their heart.' A beautiful expression of identity.",
+    "aralTitle": "The Aral Sea",
+    "aralText": "A poetic tribute to a majestic landscape. A story of resilience, desert winds, and the eternal beauty of memory. It remains a symbol of Karakalpakstan's deep, quiet soul.",
+    "patternsTitle": "Traditional Ornaments",
+    "patternsDesc": "Geometric lines, terracotta sands, and deep blue skies are woven into patterns. Tap to discover their meanings.",
+    "patterns": {
+      "uy": {
+        "name": "Muyiz (Horn)",
+        "desc": "Represents strength, protection, and the abundance of life."
+      },
+      "gul": {
+        "name": "Gúl (Flower)",
+        "desc": "A symbol of beauty, youth, and the cycle of nature."
+      },
+      "ay": {
+        "name": "Ay (Moon)",
+        "desc": "Represents guidance, the night sky, and royalty (Ayxan)."
+      }
+    },
+    "heritageQuote": "Karakalpakstan — the soul of Gulayxan"
+  },
+  "Constellation": {
+    "title": "Gulayxan's Stars",
+    "subtitle": "The stars know Gulayxan's dreams...",
+    "panelTitle": "Star Cluster details",
+    "clusters": {
+      "travel": {
+        "title": "Travel Dreams",
+        "desc": "Exploring Europe, standing in Swiss meadows, witnessing the northern lights in Iceland, and climbing historical steps in Kyoto."
+      },
+      "reading": {
+        "title": "Reading Goals",
+        "desc": "To read 100 classics, dive deeper into romantic history novels, and gather a library that smells of adventure and old wisdom."
+      },
+      "places": {
+        "title": "Places to Explore",
+        "desc": "From the quiet deserts of Karakalpakstan to the snowy peaks of Interlaken, from Tokyo's neon streets to Prague's medieval spires."
+      },
+      "life": {
+        "title": "Life Dreams",
+        "desc": "To live a life filled with discovery, to inspire others with stories, and to remain as beautiful and elegant as the queen of the moon."
+      },
+      "adventures": {
+        "title": "Adventures",
+        "desc": "Paragliding over Alpine lakes, riding trains through mountain passes, and stargazing from the ancient ruins of Khorezm."
+      }
+    }
+  },
+  "Letters": {
+    "title": "Letters to Gulayxan",
+    "subtitle": "Messages drifting through space, waiting for her key",
+    "readLetter": "Read Letter",
+    "letter1Title": "✉️ Her Love of Books",
+    "letter1Content": "Dear Gulayxan,\n\nYou carry whole universes inside your mind. Every book you open is a gateway to another life, another country, another heart. Never lose your love for stories. They will lead you to places you haven't even dreamed of yet.\n\nKeep reading, for your mind is a library of wonders.",
+    "letter2Title": "✉️ Her Interlaken Dream",
+    "letter2Content": "Dear Gulayxan,\n\nOne day, you will stand in Interlaken. You will feel the cool mountain breeze on your face, hear the soft splash of Lake Brienz's turquoise water, and look up at the towering Eiger. That dream isn't just a fantasy; it is a preview of your future. It is waiting for you.\n\nPrepare your backpack, Switzerland is calling.",
+    "letter3Title": "✉️ Her Cultural Pride",
+    "letter3Content": "Dear Gulayxan,\n\nYou come from a land of ancient tales, where patterns hold the history of a proud heritage. Karakalpakstan is woven into who you are—its vast skies, terracotta sands, and beautiful language. Carry your roots with pride as you travel the world. They make you unique.\n\nAlways remember the beauty of your home.",
+    "letter4Title": "✉️ Future Adventures",
+    "letter4Content": "Dear Gulayxan,\n\nDo not be afraid of the unknown. Life is a collection of chapters, and yours is going to be filled with action, adventure, and breathtaking sights. You have the courage of a paraglider and the curiosity of a child. Go out and capture the horizon.\n\nThe world belongs to those who dare.",
+    "letter5Title": "✉️ The Joy of Discovery",
+    "letter5Content": "Dear Gulayxan,\n\nAs the Rose and the Queen of the Moon, you shine in the darkest skies. May your path be illuminated by stars of discovery, kind strangers, and unforgettable sunsets. This digital world was built to remind you of who you are and where you are going.\n\nYour journey has only just begun."
+  },
+  "Outro": {
+    "line1": "The world is vast.",
+    "line2": "Countless stories wait to be discovered.",
+    "line3": "Every page.",
+    "line4": "Every journey.",
+    "line5": "Every dream.",
+    "line6": "Is only the beginning.",
+    "finalMessage": "Gulayxan, the journey continues..."
+  }
+}
